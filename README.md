@@ -18,11 +18,11 @@ Currently a student at **Tsinghua University & Cornell University**, and running
 
 #### Featured Open-Source Project
 
-**[agent-office](https://github.com/jeffkk23/agent-office)** — Turn your local LLMs (Ollama / LM Studio), coding agents (Claude Code / Codex), and background scripts into a live visual AI office with a real-time Memory Guard and a configurable AI COO. Zero dependencies.
+**[agent-office](https://github.com/jeffkk23/agent-office)** — Put your local LLMs, coding agents, and background scripts into one live visual office — see who's actually working, who's stuck waiting for you, and how much RAM you really have left. Zero dependencies.
 → [Repository](https://github.com/jeffkk23/agent-office) · [Live Interactive Demo](https://jeffkk23.github.io/agent-office/)
 
 <a href="https://github.com/jeffkk23/agent-office">
-  <img src="https://raw.githubusercontent.com/jeffkk23/agent-office/main/assets/hero-en.png" alt="Agent Office" width="600" />
+  <img src="https://raw.githubusercontent.com/jeffkk23/agent-office/main/assets/demo-en.gif" alt="Agent Office" width="600" />
 </a>
 
 ---
