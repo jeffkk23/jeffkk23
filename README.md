@@ -1,4 +1,4 @@
-### JeffFUNG
+### Jeff Fung
 
 Cross-domain builder exploring what one person can ship in the AI era.
 
